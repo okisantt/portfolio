@@ -30,8 +30,8 @@ export const BIOGRAFIA: PageContent = {
       title: "Quem sou",
       kicker: "Apresentação",
       paragraphs: [
-        "Me chamo Isaac Santana Muniz, tenho 23 anos e curso Engenharia de Software. Atuo com foco em back-end, desenvolvendo APIs e serviços com atenção à modelagem de dados, à segurança e à manutenção.",
-        "Minha trajetória junta dois mundos: a tecnologia e a operação. Trabalho em ambiente industrial como vigilante patrimonial, onde aprendi a seguir protocolo, registrar o que acontece e enxergar processo em tudo.",
+        "Me chamo Isaac Santana Muniz, tenho 24 anos e curso Engenharia de Software. Atuo com foco em back-end, desenvolvendo APIs e serviços com atenção à modelagem de dados, à segurança e à manutenção.",
+        "Minha trajetória junta dois mundos: a tecnologia e a operação. Hoje sou bombeiro civil na Fundação São Francisco Xavier (FSFX), depois de quase três anos como vigilante patrimonial em ambiente industrial. Foi ali que aprendi a seguir protocolo, registrar o que acontece e enxergar processo em tudo.",
       ],
     },
     {
@@ -112,23 +112,31 @@ export const OPERACIONAL: PageContent = {
   eyebrow: "Experiência na área operacional",
   title: "Experiência Operacional",
   intro:
-    "A rotina de segurança em ambiente industrial, onde disciplina e registro vêm antes de tudo.",
+    "Da vigilância patrimonial ao corpo de bombeiros civil: rotinas em que disciplina, prevenção e registro vêm antes de tudo.",
   description:
-    "Experiência operacional de Isaac Santana Muniz: vigilância patrimonial, relatórios e indicadores e formação técnica.",
+    "Experiência operacional de Isaac Santana Muniz: bombeiro civil na FSFX, vigilância patrimonial, relatórios e indicadores e formação técnica.",
   sections: [
     {
-      title: "G4S Vanguarda",
-      kicker: "Vigilante Patrimonial · jan 2024 – presente · ambiente industrial, MG",
+      title: "Fundação São Francisco Xavier",
+      kicker: "Bombeiro Civil · nov 2026 – presente · FSFX, MG",
       paragraphs: [
-        "Realizo o controle de acesso de pessoas e veículos, a conferência de credenciais e o registro de entradas e saídas, além de rondas preventivas e do atendimento e registro de ocorrências com comunicação via rádio, sempre seguindo os protocolos do ambiente industrial.",
-        "Faço também o monitoramento ativo de CFTV em pontos críticos, para identificar desvios e acionar a resposta conforme o procedimento.",
+        "Atuo como bombeiro civil na FSFX, com foco em prevenção: inspeção de equipamentos e rotas de fuga, resposta a princípios de incêndio e primeiro atendimento em emergências, sempre seguindo os planos e protocolos da instituição.",
+        "Levo para a nova função a disciplina de registro e de comunicação via rádio construída nos anos de segurança patrimonial.",
+      ],
+    },
+    {
+      title: "G4S Vanguarda",
+      kicker: "Vigilante Patrimonial · jan 2024 – nov 2026 · ambiente industrial, MG",
+      paragraphs: [
+        "Realizei o controle de acesso de pessoas e veículos, a conferência de credenciais e o registro de entradas e saídas, além de rondas preventivas e do atendimento e registro de ocorrências com comunicação via rádio, sempre seguindo os protocolos do ambiente industrial.",
+        "Fiz também o monitoramento ativo de CFTV em pontos críticos, para identificar desvios e acionar a resposta conforme o procedimento.",
       ],
     },
     {
       title: "Dados na operação",
       kicker: "Relatórios e indicadores",
       paragraphs: [
-        "Com uma rotina orientada a dados, elaboro e atualizo relatórios operacionais e indicadores: Excel para organizar e padronizar registros e controles, Power BI para dashboards e acompanhamento de ocorrências, PowerPoint para apresentar resultados.",
+        "Com uma rotina orientada a dados, elaborei e atualizei relatórios operacionais e indicadores: Excel para organizar e padronizar registros e controles, Power BI para dashboards e acompanhamento de ocorrências, PowerPoint para apresentar resultados.",
         "É onde a operação encontra a análise: o que foi registrado no turno vira informação para melhorar o processo.",
       ],
     },

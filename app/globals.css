@@ -1053,8 +1053,15 @@ html[data-transit="cover"] .rise {
     min-height: 0;
   }
 
+  /* Same as on wide screens: the number stays pinned under the header while
+     its section scrolls beneath it, until the next section pushes it up. */
   .np-num {
-    position: static;
+    top: 5rem;
+    z-index: 2;
+    margin: 0 calc(-1 * max(1.25rem, 4.6%));
+    padding: 0.9rem max(1.25rem, 4.6%) 1rem;
+    background: rgb(var(--bg));
+    box-shadow: 0 1.2rem 1.4rem -0.4rem rgb(var(--bg));
     font-size: 5.2rem;
   }
 
