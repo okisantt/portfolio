@@ -21,12 +21,12 @@
 
 <table>
 <tr>
-<td width="50%"><img src="docs/inicio.webp" alt="Capa com papel vinho rasgado e retrato em preto e branco"><br><sub><b>Capa.</b> O contorno do rasgo é calculado em código, com semente fixa.</sub></td>
-<td width="50%"><img src="docs/projetos.webp" alt="Pilha de projetos em perspectiva"><br><sub><b>Projetos.</b> A folha sob o cursor se levanta.</sub></td>
+<td width="50%" valign="top"><img src="docs/inicio.webp" alt="Capa com papel vinho rasgado e retrato em preto e branco"><br><sub><b>Capa.</b> O contorno do rasgo é calculado em código, com semente fixa.</sub></td>
+<td width="50%" valign="top"><img src="docs/projetos.webp" alt="Pilha de projetos em perspectiva"><br><sub><b>Projetos.</b> A folha sob o cursor se levanta.</sub></td>
 </tr>
 <tr>
-<td><img src="docs/ciberseguranca.webp" alt="Página numerada sobre cibersegurança"><br><sub><b>Páginas numeradas.</b> Leitura em sequência.</sub></td>
-<td><img src="docs/hobbies.webp" alt="Página interativa de hobbies"><br><sub><b>Hobbies.</b> Um palco que reage ao mouse.</sub></td>
+<td valign="top"><img src="docs/ciberseguranca.webp" alt="Página numerada sobre cibersegurança"><br><sub><b>Páginas numeradas.</b> Leitura em sequência.</sub></td>
+<td valign="top"><img src="docs/hobbies.webp" alt="Página interativa de hobbies"><br><sub><b>Hobbies.</b> Um palco que reage ao mouse.</sub></td>
 </tr>
 </table>
 
