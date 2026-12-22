@@ -1,7 +1,36 @@
-# Portfólio — Isaac Santana Muniz
+<div align="center">
 
-Portfólio em Next.js com apresentação responsiva, navegação acessível e um fluxo
-server-side para solicitar acesso ao currículo profissional.
+<a href="https://www.santt.dev/"><picture>
+<source media="(prefers-reduced-motion: reduce)" srcset="docs/inicio.webp">
+<img src="docs/demo.webp" width="100%" alt="Passeio pelo portfólio: o nome é digitado, o papel vinho rasga e revela o retrato, e os projetos aparecem em uma pilha de folhas">
+</picture></a>
+
+# Portfólio de Isaac Santana Muniz
+
+**Papel rasgado, seda vinho e um retrato em preto e branco.<br>Por trás, um fluxo seguro para pedir o currículo.**
+
+[**santt.dev**](https://www.santt.dev/) &nbsp;|&nbsp; [Vídeo (18 s)](docs/demo.mp4) &nbsp;|&nbsp; [Telas](#telas) &nbsp;|&nbsp; [Fluxo de segurança](#fluxo-de-segurança) &nbsp;|&nbsp; [In English](#in-english)
+
+![Next.js 16](https://img.shields.io/badge/Next.js_16-000?logo=nextdotjs) ![React 19](https://img.shields.io/badge/React_19-20232a?logo=react) ![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?logo=typescript&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0b1120?logo=tailwindcss) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169e1?logo=postgresql&logoColor=white)
+
+</div>
+
+## Telas
+
+<table>
+<tr>
+<td width="50%"><img src="docs/inicio.webp" alt="Capa com papel vinho rasgado e retrato em preto e branco"><br><sub><b>Capa.</b> O contorno do rasgo é calculado em código, com semente fixa.</sub></td>
+<td width="50%"><img src="docs/projetos.webp" alt="Pilha de projetos em perspectiva"><br><sub><b>Projetos.</b> A folha sob o cursor se levanta.</sub></td>
+</tr>
+<tr>
+<td><img src="docs/ciberseguranca.webp" alt="Página numerada sobre cibersegurança"><br><sub><b>Páginas numeradas.</b> Leitura em sequência.</sub></td>
+<td><img src="docs/hobbies.webp" alt="Página interativa de hobbies"><br><sub><b>Hobbies.</b> Um palco que reage ao mouse.</sub></td>
+</tr>
+</table>
+
+<div align="center">
+<img src="docs/celular-inicio.webp" width="260" alt="Capa no celular"> &nbsp; <img src="docs/celular-projetos.webp" width="260" alt="Projetos no celular">
+</div>
 
 ## Estrutura
 
@@ -95,3 +124,7 @@ npm run typecheck
 npm run build
 npm audit --omit=dev
 ```
+
+## In English
+
+My personal site, built with Next.js 16, React 19 and Tailwind CSS. The torn-paper edge is generated in code from a fixed seed, and every animation respects `prefers-reduced-motion`. The résumé is never exposed: visitors confirm their e-mail with a one-time code, I approve the request, and a private link valid for 24 hours streams the file from a private bucket.
