@@ -1,15 +1,17 @@
 <div align="center">
 
+<p>
 <a href="https://www.santt.dev/"><picture>
 <source media="(prefers-reduced-motion: reduce)" srcset="docs/inicio.webp">
 <img src="docs/demo.webp" width="100%" alt="Passeio pelo portfólio: o nome é digitado, o papel vinho rasga e revela o retrato, e os projetos aparecem em uma pilha de folhas">
 </picture></a>
+</p>
 
 # Portfólio de Isaac Santana Muniz
 
 **Papel rasgado, seda vinho e um retrato em preto e branco.<br>Por trás, um fluxo seguro para pedir o currículo.**
 
-[**santt.dev**](https://www.santt.dev/) &nbsp;|&nbsp; [Vídeo (18 s)](docs/demo.mp4) &nbsp;|&nbsp; [Telas](#telas) &nbsp;|&nbsp; [Fluxo de segurança](#fluxo-de-segurança) &nbsp;|&nbsp; [In English](#in-english)
+[**santt.dev**](https://www.santt.dev/) &nbsp;|&nbsp; [Vídeo (18 s)](https://cdn.jsdelivr.net/gh/okisantt/portfolio@main/docs/demo.mp4) &nbsp;|&nbsp; [Telas](#telas) &nbsp;|&nbsp; [Fluxo de segurança](#fluxo-de-segurança) &nbsp;|&nbsp; [In English](#in-english)
 
 ![Next.js 16](https://img.shields.io/badge/Next.js_16-000?logo=nextdotjs) ![React 19](https://img.shields.io/badge/React_19-20232a?logo=react) ![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?logo=typescript&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0b1120?logo=tailwindcss) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169e1?logo=postgresql&logoColor=white)
 
