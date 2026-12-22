@@ -24,12 +24,30 @@ export const PROJECTS: readonly Project[] = [
       "Portfólio autoral com layout minimalista e navegação fluida, criado para reunir experiências, projetos, competências e contato em um único lugar.",
     stack: ["Next.js", "React", "TypeScript", "Tailwind CSS", "PostgreSQL"],
     cover: {
-      src: "/projects/portfolio-capa.jpg",
+      src: "/projects/portfolio-capa.webp",
       alt: "Capa do portfólio: papel vinho rasgado revelando o retrato de Isaac",
     },
+    gallery: [
+      {
+        src: "/projects/portfolio-projetos.webp",
+        alt: "Página de projetos com as folhas empilhadas em perspectiva",
+        label: "Projetos",
+      },
+      {
+        src: "/projects/portfolio-ciberseguranca.webp",
+        alt: "Página numerada sobre cibersegurança",
+        label: "Páginas numeradas",
+      },
+      {
+        src: "/projects/portfolio-hobbies.webp",
+        alt: "Palco interativo de hobbies",
+        label: "Hobbies",
+      },
+    ],
     links: [
       { href: "https://santt.dev", label: "Visitar o site" },
       { href: "https://github.com/okisantt/portfolio", label: "Ver o código" },
+      { href: "https://cdn.jsdelivr.net/gh/okisantt/portfolio@main/docs/demo.mp4", label: "Ver o vídeo" },
     ],
     sections: [
       {
@@ -64,17 +82,35 @@ export const PROJECTS: readonly Project[] = [
     slug: "epi-sentinel",
     name: "EPI Sentinel",
     category: "Sistema operacional",
-    status: "Em desenvolvimento (MVP)",
+    status: "Código aberto",
     summary:
-      "Sistema para controle de equipamentos de proteção individual, com cadastro de colaboradores e itens, validade, alertas e histórico de entregas para auditoria.",
-    stack: ["Next.js", "TypeScript", "Tailwind CSS"],
-    cover: { src: "/projects/epi-sentinel02.png", alt: "Dashboard de controle de EPIs do EPI Sentinel" },
+      "Sistema para controle de equipamentos de proteção individual: estoque, validade, entregas, inspeções e uma trilha de auditoria que acusa qualquer alteração.",
+    stack: ["Next.js", "React", "TypeScript", "Tailwind CSS", "SQLite"],
+    cover: {
+      src: "/projects/epi-sentinel-painel.webp",
+      alt: "Dashboard do EPI Sentinel com indicadores, alertas e entregas por mês",
+    },
     gallery: [
-      { src: "/projects/epi-sentinel01.png", alt: "Tela de autenticação do EPI Sentinel", label: "Autenticação" },
-      { src: "/projects/epi-sentinel02.png", alt: "Dashboard de controle de EPIs", label: "Dashboard" },
-      { src: "/projects/epi-sentinel03.png", alt: "Tela de auditoria e histórico do EPI Sentinel", label: "Auditoria" },
+      {
+        src: "/projects/epi-sentinel-bloqueio.webp",
+        alt: "Formulário de entrega recusando um protetor facial com certificado vencido",
+        label: "Entrega bloqueada",
+      },
+      {
+        src: "/projects/epi-sentinel-ficha.webp",
+        alt: "Ficha de controle de EPI de um colaborador, pronta para impressão",
+        label: "Ficha NR-6",
+      },
+      {
+        src: "/projects/epi-sentinel-auditoria.webp",
+        alt: "Trilha de auditoria com o aviso de trilha íntegra",
+        label: "Auditoria",
+      },
     ],
-    links: [],
+    links: [
+      { href: "https://github.com/okisantt/epi-sentinel", label: "Ver o código" },
+      { href: "https://cdn.jsdelivr.net/gh/okisantt/epi-sentinel@main/docs/demo.mp4", label: "Ver o vídeo" },
+    ],
     sections: [
       {
         title: "O problema",
@@ -87,17 +123,23 @@ export const PROJECTS: readonly Project[] = [
         title: "Solução",
         kicker: "O que faz",
         list: [
-          "Controle de entrega, validade e reposição de EPIs",
-          "Alertas para o que está pendente",
-          "Histórico de ações e trilha de auditoria",
-          "Visibilidade operacional por colaborador e por setor",
+          "Barra a entrega de EPI com certificado vencido ou sem estoque",
+          "Avisa certificado vencendo, troca atrasada e estoque abaixo do mínimo",
+          "Ficha de fornecimento da NR-6 por colaborador, pronta para imprimir e assinar",
+          "Inspeções com pendências que só fecham com a correção descrita",
+          "Trilha de auditoria selada, com um botão que aponta o primeiro registro alterado",
+          "Perfis de administrador, técnico e auditor, este só com leitura",
         ],
       },
       {
         title: "Tecnologias",
-        kicker: "Como está sendo feito",
-        paragraphs: [
-          "Next.js, TypeScript e Tailwind CSS. O MVP já tem a base pronta para virar uma solução web completa.",
+        kicker: "Como foi feito",
+        list: [
+          "Next.js, React, TypeScript e Tailwind CSS",
+          "SQLite embutido no Node.js, sem serviço de banco para manter",
+          "Auditoria em cadeia com HMAC-SHA256 e senhas com scrypt",
+          "Login com limite de tentativas por e-mail e por endereço",
+          "33 testes automatizados, que rodam a cada envio de código",
         ],
       },
     ],
@@ -108,9 +150,33 @@ export const PROJECTS: readonly Project[] = [
     category: "Cibersegurança",
     status: "Código aberto",
     summary:
-      "Roteiro interativo de aprendizado em hacking ético e cibersegurança, que organiza uma lista curada de recursos em um caminho guiado.",
+      "Roteiro interativo de aprendizado em hacking ético e cibersegurança, que organiza uma lista curada de 1.345 recursos em uma trilha de sete etapas.",
     stack: ["Next.js", "React", "TypeScript"],
-    links: [{ href: "https://github.com/okisantt/Painel-Hacking", label: "Ver o código" }],
+    cover: {
+      src: "/projects/painel-hacking-painel.webp",
+      alt: "Página inicial do Painel Hacking com os números do guia e o próximo recurso",
+    },
+    gallery: [
+      {
+        src: "/projects/painel-hacking-trilha.webp",
+        alt: "Trilha com sete etapas e barras de progresso",
+        label: "Trilha",
+      },
+      {
+        src: "/projects/painel-hacking-etapa.webp",
+        alt: "Recursos da etapa de fundamentos, com itens salvos e feitos",
+        label: "Etapa",
+      },
+      {
+        src: "/projects/painel-hacking-biblioteca.webp",
+        alt: "Biblioteca filtrada por nmap, com os filtros abertos",
+        label: "Busca",
+      },
+    ],
+    links: [
+      { href: "https://github.com/okisantt/Painel-Hacking", label: "Ver o código" },
+      { href: "https://cdn.jsdelivr.net/gh/okisantt/Painel-Hacking@main/docs/demo.mp4", label: "Ver o vídeo" },
+    ],
     sections: [
       {
         title: "Contexto",
@@ -123,10 +189,10 @@ export const PROJECTS: readonly Project[] = [
         title: "Solução",
         kicker: "O que faz",
         list: [
-          "Painel com métricas do guia e recursos em destaque",
-          "Roteiro com etapas recomendadas, que filtram a biblioteca",
-          "Biblioteca com filtro por seção, por tipo e busca por texto",
-          "Favoritos para guardar recursos",
+          "Trilha em sete etapas, de fundamentos a carreira, com o progresso de cada uma",
+          "Biblioteca com busca que ignora acentos e filtros por etapa, seção, tipo e situação",
+          "Endereço que guarda o filtro, para enviar uma busca pronta a alguém",
+          "Salvos e feitos guardados no navegador, com exportação para outro computador",
           "Layout responsivo, com barra lateral no computador e navegação inferior no celular",
         ],
       },
@@ -135,7 +201,7 @@ export const PROJECTS: readonly Project[] = [
         kicker: "Como foi feito",
         paragraphs: [
           "Next.js, React e TypeScript, com scripts que processam e validam os dados dos recursos.",
-          "Os recursos vêm do Guia de Cyber Security, mantido publicamente por arthurspk, a quem pertence todo o crédito pela curadoria. O projeto tem fins educacionais.",
+          "A maior parte dos recursos vem do Guia de Cyber Security, mantido publicamente por arthurspk, a quem pertence o crédito por essa curadoria. A organização em etapas, 98 recursos complementares, os scripts e a interface são deste projeto, que tem fins educacionais.",
         ],
       },
     ],
@@ -146,9 +212,33 @@ export const PROJECTS: readonly Project[] = [
     category: "Produtividade",
     status: "Código aberto",
     summary:
-      "Organizador pessoal com interface inspirada no Notion, que reúne tarefas, metas e hábitos.",
+      "Organizador pessoal que reúne tarefas, metas e hábitos, roda no próprio computador e guarda tudo em um arquivo, sem conta e sem nuvem.",
     stack: ["React", "Vite", "TypeScript", "Node.js", "Express", "SQLite"],
-    links: [{ href: "https://github.com/okisantt/bloco_afazeres", label: "Ver o código" }],
+    cover: {
+      src: "/projects/bloco-de-afazeres-inicio.webp",
+      alt: "Página inicial do Bloco de Afazeres com o resumo do dia",
+    },
+    gallery: [
+      {
+        src: "/projects/bloco-de-afazeres-tarefas.webp",
+        alt: "Lista de tarefas com prioridades e prazos",
+        label: "Tarefas",
+      },
+      {
+        src: "/projects/bloco-de-afazeres-metas.webp",
+        alt: "Metas com anéis de progresso",
+        label: "Metas",
+      },
+      {
+        src: "/projects/bloco-de-afazeres-habitos.webp",
+        alt: "Hábitos com sequência de dias",
+        label: "Hábitos",
+      },
+    ],
+    links: [
+      { href: "https://github.com/okisantt/bloco_afazeres", label: "Ver o código" },
+      { href: "https://cdn.jsdelivr.net/gh/okisantt/bloco_afazeres@main/docs/demo.mp4", label: "Ver o vídeo" },
+    ],
     sections: [
       {
         title: "Contexto",
@@ -161,9 +251,11 @@ export const PROJECTS: readonly Project[] = [
         title: "Solução",
         kicker: "O que faz",
         list: [
-          "Tarefas com prioridade e prazo",
+          "Página inicial que junta o que vence hoje, os hábitos do dia e as metas abertas",
+          "Tarefas com prioridade, prazo, busca e a opção de desfazer",
           "Metas com alvo numérico, progresso em porcentagem e data limite",
-          "Hábitos diários ou semanais, com registro por data e sequências automáticas",
+          "Hábitos diários ou semanais, com sequência automática e histórico de 28 dias",
+          "Tema claro e escuro, no computador e no celular",
         ],
       },
       {
@@ -172,7 +264,8 @@ export const PROJECTS: readonly Project[] = [
         list: [
           "Interface em React, Vite, TypeScript e Tailwind CSS",
           "API REST em Node.js, Express e TypeScript",
-          "Persistência em SQLite",
+          "SQLite embutido no Node.js, com migrações que preservam os dados de quem já usava",
+          "API que só responde ao próprio computador, com 17 testes automatizados",
         ],
       },
     ],
